@@ -72,78 +72,135 @@ const afshan = {
 
 ## Professional Experience
 
-### Software Engineer — StationLive
-**UK-Based Project | Remote | Aug 2026 – Present**
+## Professional Journey
 
-- Developing a web-based station information and passenger community platform using React and modern web technologies.
-- Implementing journey planning, live passenger chat, community reports, and user accounts.
-- Integrating Supabase authentication, PostgreSQL, real-time functionality, and cloud storage.
-- Developing responsive interfaces and application workflows.
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/CAREER%20TIMELINE-6D1F3A?style=for-the-badge&labelColor=242027](https://img.shields.io/badge/CAREER%20TIMELINE-6D1F3A?style=for-the-badge\&labelColor=242027)"/>
+
+\</div>
+
+\<table>
+\<tr>
+\<td width="5%" align="center" valign="top">
+\<font color="#6D1F3A">●\</font>\<br/>│\<br/>│
+\</td>
+\<td width="95%">
+
+### Software Engineer — StationLive
+
+**Aug 2026 – Present** · UK-Based Project · Remote
+
+- Developing a station information and passenger community platform using React.
+- Implementing journey planning, live passenger chat, and community reports.
+- Integrating Supabase authentication, PostgreSQL, and real-time functionality.
+
+\</td> \</tr> \<tr> \<td align="center" valign="top">●\<br/>│\<br/>│\</td> \<td>
 
 ### MERN Stack Developer — Tyro Soft
-**Gujranwala, Pakistan | Remote | Jun 2026 – Present**
 
-- Developing full-stack applications using MongoDB, Express.js, React.js, and Node.js.
-- Building and integrating RESTful APIs.
-- Implementing JWT authentication and role-based access control.
-- Collaborating with distributed teams through sprint planning and code reviews.
+**Jun 2026 – Present** · Gujranwala, Pakistan · Remote
+
+- Developing full-stack applications using MongoDB, Express, React, and Node.js.
+- Building REST APIs, JWT authentication, and role-based access control.
+- Collaborating with distributed development teams.
+
+\</td>
+\</tr>
+\<tr>
+\<td align="center" valign="top">●\<br/>│\<br/>│\</td>
+\<td>
 
 ### Software Developer — CanDev Software Agency
-**Gujrat, Pakistan | Feb 2026 – Jul 2026**
 
-- Developed full-stack features using React.js, JavaScript, and REST APIs.
-- Integrated React applications with .NET backend APIs.
+**Feb 2026 – Jul 2026** · Gujrat, Pakistan
+
+- Developed full-stack features using React.js and REST APIs.
+- Integrated React frontend applications with .NET backend services.
 - Contributed to migrating a legacy administrative interface to React.
-- Built reusable components and resolved frontend/backend integration issues.
+
+\</td> \</tr> \<tr> \<td align="center" valign="top">●\<br/>│\<br/>│\</td> \<td>
 
 ### Full-Stack Developer — Azeez Bhatti Shaheed Teaching Hospital
-**Healthcare Software Project | Sep 2025 – Jun 2026**
 
-- Developed and deployed MediServe, a production healthcare application digitizing medical examination and certificate workflows.
-- Implemented patient registration, laboratory processing, consultant reviews, approvals, and certificate generation.
-- Developed role-based access control for doctors, hospital staff, and administrators.
-- Implemented QR-based certificate verification, audit trails, and secure data handling.
-- Reduced medical certificate processing time from approximately 30 minutes to 8 minutes per case.
+**Sep 2025 – Jun 2026** · Healthcare Software Project
+
+- Developed MediServe, a production healthcare examination and certificate management system.
+- Digitized patient registration, laboratory processing, consultant reviews, and approvals.
+- Implemented RBAC, audit trails, and QR-based certificate verification.
+- Reduced processing time from approximately 30 minutes to 8 minutes per case.
+
+\</td>
+\</tr>
+\<tr>
+\<td align="center" valign="top">●\<br/>│\<br/>│\</td>
+\<td>
 
 ### Full-Stack Web Developer — BioNexam
-**Project-Based | Jan 2025 – Apr 2026**
 
-- Developed a web-based SaaS platform using Next.js, Node.js, Express.js, and MongoDB.
-- Built REST APIs, dashboards, and database-driven features.
-- Implemented authentication, RBAC, backend validation, and structured data retrieval.
-- Maintained and improved application functionality.
+**Jan 2025 – Apr 2026** · Lahore, Pakistan · Project-Based
+
+- Developed a SaaS platform using Next.js, Node.js, Express, and MongoDB.
+- Built dashboards, REST APIs, and database-driven features.
+- Implemented authentication and role-based access control.
+
+\</td>
+\</tr>
+\<tr>
+\<td align="center" valign="top">●\<br/>│\<br/>│\</td>
+\<td>
 
 ### AI-Assisted Full-Stack Developer — IDO Innotech
-**International / Remote | Jun 2025 – Dec 2025**
 
-- Developed full-stack application features and integrated frontend components with backend APIs.
-- Used AI-assisted development workflows to investigate bugs and implement solutions.
-- Validated generated code through testing and debugging.
+**Jun 2025 – Dec 2025** · International / Remote
+
+- Developed full-stack application features and backend integrations.
+- Used AI-assisted development workflows for debugging and implementation.
+- Validated generated solutions through testing.
+
+\</td>
+\</tr>
+\<tr>
+\<td align="center" valign="top">●\<br/>│\<br/>│\</td>
+\<td>
 
 ### Frontend Developer — OnRoad24Seven ApS
-**Denmark | Remote / Part-Time | Jun 2024 – Jun 2025**
 
-- Developed responsive React.js interfaces for a transportation-related platform.
+**Jun 2024 – Jun 2025** · Denmark · Remote / Part-Time
+
+- Developed responsive React.js interfaces.
 - Integrated frontend components with backend APIs.
-- Improved application usability and resolved UI issues.
-- Collaborated on ongoing feature development.
+- Improved usability and collaborated on feature development.
+
+\</td>
+\</tr>
+\<tr>
+\<td align="center" valign="top">●\<br/>│\<br/>│\</td>
+\<td>
 
 ### Frontend Web Developer — Business Incubation Center
-**Pakistan | May 2024 – Jun 2024**
+
+**May 2024 – Jun 2024** · Pakistan
 
 - Developed frontend UI components using modern web technologies.
 - Contributed to startup-oriented development projects.
-- Strengthened practical development and problem-solving skills.
+
+\</td>
+\</tr>
+\<tr>
+\<td align="center" valign="top">●\</td>
+\<td>
 
 ### Web Development Instructor — Genius Grades Studio
-**Pakistan | Oct 2023 – May 2024**
 
-- Trained and mentored 40+ students in web development.
-- Delivered practical training in HTML, CSS, JavaScript, React, and backend fundamentals.
-- Guided students through development projects and portfolio building.
+**Oct 2023 – May 2024** · Pakistan
 
----
+- Trained and mentored 40+ students in HTML, CSS, JavaScript, React, and backend fundamentals.
+- Guided students through practical development projects and portfolio building.
 
+\</td>
+\</tr>
+\</table>
 ## Career Highlights
 
 | Achievement | Impact |
