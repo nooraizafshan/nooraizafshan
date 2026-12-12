@@ -20,13 +20,13 @@
 
 ## About Me
 
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 I'm a Full-Stack Software Engineer with approximately 3 years of combined professional, freelance, and project-based development experience.
 
 I specialize in building responsive web applications, SaaS platforms, REST APIs, and database-driven systems.
 
-My experience includes working with international projects, developing production applications, integrating backend services, and building digital solutions for real-world problems.
+My experience includes international projects, production applications, backend integrations, and digital solutions for real-world problems.
 
 ```typescript
 const afshan = {
@@ -34,6 +34,7 @@ const afshan = {
   experience: "Approximately 3 Years",
   location: "Pakistan",
   education: "BS Software Engineering",
+
   specialization: [
     "MERN Stack",
     "Next.js",
@@ -41,16 +42,19 @@ const afshan = {
     "AI & LLM Applications",
     "Healthcare Technology"
   ],
+
   interests: [
     "Scalable Software Architecture",
     "Artificial Intelligence",
     "Healthcare Innovation",
     "SaaS Development"
   ],
+
   currentlyWorking: [
     "StationLive",
     "Tyro Soft"
   ],
+
   openTo: [
     "Remote Opportunities",
     "International Collaboration",
@@ -64,7 +68,7 @@ const afshan = {
 ![Experience](https://img.shields.io/badge/Experience-~3%20Years-6D1F3A?style=for-the-badge)
 ![Mentorship](https://img.shields.io/badge/Mentored-40%2B-8B3A52?style=for-the-badge)
 ![Healthcare](https://img.shields.io/badge/Healthcare-MediServe-6D1F3A?style=for-the-badge)
-![Development](https://img.shields.io/badge/Focus-Full--Stack-242027?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Full--Stack-242027?style=for-the-badge)
 
 </div>
 
@@ -72,111 +76,146 @@ const afshan = {
 
 ## Professional Experience
 
-## Professional Journey
+<div align="center">
 
-\<div align="center">
+<img src="https://img.shields.io/badge/MY%20CAREER%20JOURNEY-6D1F3A?style=for-the-badge&labelColor=242027"/>
 
-\<img src="[https://img.shields.io/badge/CAREER%20TIMELINE-6D1F3A?style=for-the-badge&labelColor=242027](https://img.shields.io/badge/CAREER%20TIMELINE-6D1F3A?style=for-the-badge\&labelColor=242027)"/>
+<p><sub>PROFESSIONAL EXPERIENCE · 2023 — PRESENT</sub></p>
 
-\</div>
+</div>
 
-\<table>
-\<tr>
-\<td width="5%" align="center" valign="top">
-\<font color="#6D1F3A">●\</font>\<br/>│\<br/>│
-\</td>
-\<td width="95%">
+<table width="100%" border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td width="38" align="center" valign="top">
+<img src="https://img.shields.io/badge/-●-6D1F3A?style=flat-square"/><br/>
+<sub>│</sub><br/><sub>│</sub><br/><sub>│</sub>
+</td>
+<td bgcolor="#F4E9ED">
 
 ### Software Engineer — StationLive
 
 **Aug 2026 – Present** · UK-Based Project · Remote
 
 - Developing a station information and passenger community platform using React.
-- Implementing journey planning, live passenger chat, and community reports.
-- Integrating Supabase authentication, PostgreSQL, and real-time functionality.
+- Implementing journey planning, live passenger chat, community reports, and user accounts.
+- Integrating Supabase authentication, PostgreSQL, real-time functionality, and cloud storage.
+- Developing responsive interfaces and application workflows.
 
-\</td> \</tr> \<tr> \<td align="center" valign="top">●\<br/>│\<br/>│\</td> \<td>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<img src="https://img.shields.io/badge/-●-8B3A52?style=flat-square"/><br/>
+<sub>│</sub><br/><sub>│</sub><br/><sub>│</sub>
+</td>
+<td bgcolor="#F4E9ED">
 
 ### MERN Stack Developer — Tyro Soft
 
 **Jun 2026 – Present** · Gujranwala, Pakistan · Remote
 
-- Developing full-stack applications using MongoDB, Express, React, and Node.js.
-- Building REST APIs, JWT authentication, and role-based access control.
+- Developing full-stack applications using MongoDB, Express.js, React.js, and Node.js.
+- Building and integrating RESTful APIs.
+- Implementing JWT authentication and role-based access control.
 - Collaborating with distributed development teams.
 
-\</td>
-\</tr>
-\<tr>
-\<td align="center" valign="top">●\<br/>│\<br/>│\</td>
-\<td>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<img src="https://img.shields.io/badge/-●-8B3A52?style=flat-square"/><br/>
+<sub>│</sub><br/><sub>│</sub><br/><sub>│</sub>
+</td>
+<td bgcolor="#F4E9ED">
 
 ### Software Developer — CanDev Software Agency
 
 **Feb 2026 – Jul 2026** · Gujrat, Pakistan
 
-- Developed full-stack features using React.js and REST APIs.
-- Integrated React frontend applications with .NET backend services.
+- Developed full-stack features using React.js, JavaScript, and REST APIs.
+- Integrated React frontend applications with .NET backend APIs.
 - Contributed to migrating a legacy administrative interface to React.
+- Built reusable components and resolved integration issues.
 
-\</td> \</tr> \<tr> \<td align="center" valign="top">●\<br/>│\<br/>│\</td> \<td>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<img src="https://img.shields.io/badge/-●-8B3A52?style=flat-square"/><br/>
+<sub>│</sub><br/><sub>│</sub><br/><sub>│</sub>
+</td>
+<td bgcolor="#F4E9ED">
 
 ### Full-Stack Developer — Azeez Bhatti Shaheed Teaching Hospital
 
-**Sep 2025 – Jun 2026** · Healthcare Software Project
+**Sep 2025 – Jun 2026** · Gujrat, Pakistan · Healthcare Project
 
-- Developed MediServe, a production healthcare examination and certificate management system.
-- Digitized patient registration, laboratory processing, consultant reviews, and approvals.
-- Implemented RBAC, audit trails, and QR-based certificate verification.
-- Reduced processing time from approximately 30 minutes to 8 minutes per case.
+- Developed and deployed MediServe, a production healthcare examination and certificate management system.
+- Digitized patient registration, laboratory processing, consultant reviews, approvals, and certificate generation.
+- Implemented role-based access control, audit trails, and QR-based certificate verification.
+- Reduced medical certificate processing time from approximately 30 minutes to 8 minutes per case.
 
-\</td>
-\</tr>
-\<tr>
-\<td align="center" valign="top">●\<br/>│\<br/>│\</td>
-\<td>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<img src="https://img.shields.io/badge/-●-8B3A52?style=flat-square"/><br/>
+<sub>│</sub><br/><sub>│</sub><br/><sub>│</sub>
+</td>
+<td bgcolor="#F4E9ED">
 
 ### Full-Stack Web Developer — BioNexam
 
 **Jan 2025 – Apr 2026** · Lahore, Pakistan · Project-Based
 
-- Developed a SaaS platform using Next.js, Node.js, Express, and MongoDB.
-- Built dashboards, REST APIs, and database-driven features.
-- Implemented authentication and role-based access control.
+- Developed a web-based SaaS platform using Next.js, Node.js, Express.js, and MongoDB.
+- Built REST APIs, dashboards, and database-driven features.
+- Implemented authentication, RBAC, and backend validation.
+- Worked on application functionality, debugging, and improvements.
 
-\</td>
-\</tr>
-\<tr>
-\<td align="center" valign="top">●\<br/>│\<br/>│\</td>
-\<td>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<img src="https://img.shields.io/badge/-●-8B3A52?style=flat-square"/><br/>
+<sub>│</sub><br/><sub>│</sub><br/><sub>│</sub>
+</td>
+<td bgcolor="#F4E9ED">
 
 ### AI-Assisted Full-Stack Developer — IDO Innotech
 
 **Jun 2025 – Dec 2025** · International / Remote
 
-- Developed full-stack application features and backend integrations.
-- Used AI-assisted development workflows for debugging and implementation.
-- Validated generated solutions through testing.
+- Developed full-stack application features and integrated frontend components with backend APIs.
+- Used AI-assisted development workflows to investigate bugs and implement solutions.
+- Validated generated code through testing and debugging.
 
-\</td>
-\</tr>
-\<tr>
-\<td align="center" valign="top">●\<br/>│\<br/>│\</td>
-\<td>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<img src="https://img.shields.io/badge/-●-8B3A52?style=flat-square"/><br/>
+<sub>│</sub><br/><sub>│</sub><br/><sub>│</sub>
+</td>
+<td bgcolor="#F4E9ED">
 
 ### Frontend Developer — OnRoad24Seven ApS
 
 **Jun 2024 – Jun 2025** · Denmark · Remote / Part-Time
 
-- Developed responsive React.js interfaces.
+- Developed responsive React.js interfaces for a transportation-related platform.
 - Integrated frontend components with backend APIs.
-- Improved usability and collaborated on feature development.
+- Improved application usability and resolved UI issues.
+- Collaborated on ongoing feature development.
 
-\</td>
-\</tr>
-\<tr>
-\<td align="center" valign="top">●\<br/>│\<br/>│\</td>
-\<td>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<img src="https://img.shields.io/badge/-●-8B3A52?style=flat-square"/><br/>
+<sub>│</sub><br/><sub>│</sub><br/><sub>│</sub>
+</td>
+<td bgcolor="#F4E9ED">
 
 ### Frontend Web Developer — Business Incubation Center
 
@@ -184,23 +223,30 @@ const afshan = {
 
 - Developed frontend UI components using modern web technologies.
 - Contributed to startup-oriented development projects.
+- Strengthened practical development and problem-solving skills.
 
-\</td>
-\</tr>
-\<tr>
-\<td align="center" valign="top">●\</td>
-\<td>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<img src="https://img.shields.io/badge/-●-6D1F3A?style=flat-square"/>
+</td>
+<td bgcolor="#F4E9ED">
 
 ### Web Development Instructor — Genius Grades Studio
 
 **Oct 2023 – May 2024** · Pakistan
 
 - Trained and mentored 40+ students in HTML, CSS, JavaScript, React, and backend fundamentals.
+- Delivered hands-on learning modules.
 - Guided students through practical development projects and portfolio building.
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
+
+---
+
 ## Career Highlights
 
 | Achievement | Impact |
