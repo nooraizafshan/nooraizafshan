@@ -1,298 +1,306 @@
+# Afshan Noreen
+### Full-Stack Software Engineer | MERN | Next.js | .NET | AI
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Afshan%20Noreen&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Engineer%20%7C%20MERN%20%7C%20Next.js%20%7C%20.NET&descSize=18&descAlignY=58&descColor=c7d2fe"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6D1F3A&height=200&section=header&text=Afshan%20Noreen&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Building%20Scalable%20Software%20%7C%20AI%20%7C%20Healthcare%20%7C%20SaaS&descSize=16&descAlignY=60&descColor=F4E9ED"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=3%2B+Years+Building+Real+Products;Healthcare+%7C+AI+%7C+SaaS;3+Countries+%7C+8+Companies;Mentored+40%2B+Developers;Open+to+Remote+Work+and+Collaboration" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B3A52&center=true&vCenter=true&width=750&lines=Full-Stack+Software+Engineer;MERN+Stack+%7C+Next.js+%7C+.NET;Building+Production-Ready+Applications;Exploring+AI+%26+Healthcare+Technology;Open+to+Remote+Opportunities"/>
 
-<br><br>
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/afshannoreen)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge\&logo=vercel\&logoColor=white)](https://afshan-portfolio-ruby.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:afshannoreen010@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/nooraizafshan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D1F3A?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/afshannoreen)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8B3A52?style=for-the-badge&logo=vercel&logoColor=white)](https://afshan-portfolio-ruby.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-242027?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nooraizafshan)
+[![Email](https://img.shields.io/badge/Email-6D1F3A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:afshannoreen010@gmail.com)
 
 </div>
 
 ---
 
-# About Me
+## About Me
 
-<img align="right" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+I'm a Full-Stack Software Engineer with approximately 3 years of combined professional, freelance, and project-based development experience.
+
+I specialize in building responsive web applications, SaaS platforms, REST APIs, and database-driven systems.
+
+My experience includes working with international projects, developing production applications, integrating backend services, and building digital solutions for real-world problems.
 
 ```typescript
 const afshan = {
-  role: "Full Stack Software Engineer",
-  experience: "3+ Years",
-  countries: "Pakistan • United Kingdom • Denmark",
-  education: "BS Software Engineering (2022-2026)",
-  current: ["CanDev Software Agency", "Tyro Soft"],
-
-  expertise: [
-    "React",
+  role: "Full-Stack Software Engineer",
+  experience: "Approximately 3 Years",
+  location: "Pakistan",
+  education: "BS Software Engineering",
+  specialization: [
+    "MERN Stack",
     "Next.js",
-    "Node.js",
-    ".NET",
-    "MongoDB",
-    "PostgreSQL"
+    ".NET API Integration",
+    "AI & LLM Applications",
+    "Healthcare Technology"
   ],
-
-  achievements: [
-    "Built and deployed a hospital digital examination system",
-    "Delivered production applications used by real users",
-    "Mentored 40+ developers",
-    "Worked with international teams"
+  interests: [
+    "Scalable Software Architecture",
+    "Artificial Intelligence",
+    "Healthcare Innovation",
+    "SaaS Development"
+  ],
+  currentlyWorking: [
+    "StationLive",
+    "Tyro Soft"
+  ],
+  openTo: [
+    "Remote Opportunities",
+    "International Collaboration",
+    "Interesting Projects"
   ]
 };
 ```
 
-<br>
-
 <div align="center">
 
-![](https://img.shields.io/badge/Experience-3%2B%20Years-6366F1?style=for-the-badge)
-![](https://img.shields.io/badge/Companies-8-0D1117?style=for-the-badge)
-![](https://img.shields.io/badge/Countries-3-22C55E?style=for-the-badge)
-![](https://img.shields.io/badge/Mentored-40%2B%20Developers-F59E0B?style=for-the-badge)
+![Experience](https://img.shields.io/badge/Experience-~3%20Years-6D1F3A?style=for-the-badge)
+![Mentorship](https://img.shields.io/badge/Mentored-40%2B-8B3A52?style=for-the-badge)
+![Healthcare](https://img.shields.io/badge/Healthcare-MediServe-6D1F3A?style=for-the-badge)
+![Development](https://img.shields.io/badge/Focus-Full--Stack-242027?style=for-the-badge)
 
 </div>
 
 ---
 
-# Professional Journey
+## Professional Experience
 
-<table>
-<tr>
-<td width="50%">
+### Software Engineer — StationLive
+**UK-Based Project | Remote | Aug 2026 – Present**
 
-### CanDev Software Agency
+- Developing a web-based station information and passenger community platform using React and modern web technologies.
+- Implementing journey planning, live passenger chat, community reports, and user accounts.
+- Integrating Supabase authentication, PostgreSQL, real-time functionality, and cloud storage.
+- Developing responsive interfaces and application workflows.
 
-**Software Developer**
+### MERN Stack Developer — Tyro Soft
+**Gujranwala, Pakistan | Remote | Jun 2026 – Present**
 
-Feb 2026 – Present
+- Developing full-stack applications using MongoDB, Express.js, React.js, and Node.js.
+- Building and integrating RESTful APIs.
+- Implementing JWT authentication and role-based access control.
+- Collaborating with distributed teams through sprint planning and code reviews.
 
-* React and .NET integration
-* Enterprise application development
-* API design and implementation
-* Production deployments
+### Software Developer — CanDev Software Agency
+**Gujrat, Pakistan | Feb 2026 – Jul 2026**
 
-</td>
+- Developed full-stack features using React.js, JavaScript, and REST APIs.
+- Integrated React applications with .NET backend APIs.
+- Contributed to migrating a legacy administrative interface to React.
+- Built reusable components and resolved frontend/backend integration issues.
 
-<td width="50%">
+### Full-Stack Developer — Azeez Bhatti Shaheed Teaching Hospital
+**Healthcare Software Project | Sep 2025 – Jun 2026**
 
-### Tyro Soft
+- Developed and deployed MediServe, a production healthcare application digitizing medical examination and certificate workflows.
+- Implemented patient registration, laboratory processing, consultant reviews, approvals, and certificate generation.
+- Developed role-based access control for doctors, hospital staff, and administrators.
+- Implemented QR-based certificate verification, audit trails, and secure data handling.
+- Reduced medical certificate processing time from approximately 30 minutes to 8 minutes per case.
 
-**MERN Stack Developer**
+### Full-Stack Web Developer — BioNexam
+**Project-Based | Jan 2025 – Apr 2026**
 
-Jun 2026 – Present
+- Developed a web-based SaaS platform using Next.js, Node.js, Express.js, and MongoDB.
+- Built REST APIs, dashboards, and database-driven features.
+- Implemented authentication, RBAC, backend validation, and structured data retrieval.
+- Maintained and improved application functionality.
 
-* Full-stack application development
-* Node.js and MongoDB solutions
-* REST APIs and integrations
-* Responsive web applications
+### AI-Assisted Full-Stack Developer — IDO Innotech
+**International / Remote | Jun 2025 – Dec 2025**
 
-</td>
-</tr>
+- Developed full-stack application features and integrated frontend components with backend APIs.
+- Used AI-assisted development workflows to investigate bugs and implement solutions.
+- Validated generated code through testing and debugging.
 
-<tr>
-<td width="50%">
+### Frontend Developer — OnRoad24Seven ApS
+**Denmark | Remote / Part-Time | Jun 2024 – Jun 2025**
 
-### Azeez Bhatti Hospital
+- Developed responsive React.js interfaces for a transportation-related platform.
+- Integrated frontend components with backend APIs.
+- Improved application usability and resolved UI issues.
+- Collaborated on ongoing feature development.
 
-**Full Stack Engineer**
+### Frontend Web Developer — Business Incubation Center
+**Pakistan | May 2024 – Jun 2024**
 
-Sep 2025 – Jun 2026
+- Developed frontend UI components using modern web technologies.
+- Contributed to startup-oriented development projects.
+- Strengthened practical development and problem-solving skills.
 
-* Built a complete digital examination system
-* Replaced paper-based workflows
-* Certificate and result management
-* Live production deployment
+### Web Development Instructor — Genius Grades Studio
+**Pakistan | Oct 2023 – May 2024**
 
-</td>
-
-
-
-
-
-
-### BioNexam LMS
-
-**Full Stack Developer**
-
-Sep 2025 – Jan 2026
-
-* Next.js applications
-* MongoDB integration
-* Learning management platform
-* Full-stack architecture
-
-</td>
-
-<td width="50%">
-
-### OnRoad24Seven ApS
-
-**Frontend Developer**
-
-Jun 2024 – Jun 2025
-
-* React applications
-* Component architecture
-* Dashboard development
-* Team collaboration
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### Genius Grades Studio
-
-**Web Development Instructor**
-
-Oct 2023 – May 2024
-
-* Mentored 40+ students
-* MERN stack training
-* Career guidance
-* Project supervision
-
-</td>
-
-<td width="50%">
-
-### Freelance Projects
-
-**Full Stack Developer**
-
-2023 – Present
-
-* Multiple client projects
-* Production deployments
-* International collaboration
-* Long-term maintenance
-
-</td>
-</tr>
-</table>
+- Trained and mentored 40+ students in web development.
+- Delivered practical training in HTML, CSS, JavaScript, React, and backend fundamentals.
+- Guided students through development projects and portfolio building.
 
 ---
 
-# Career Highlights
+## Career Highlights
 
-<div align="center">
-
-| Achievement                         | Impact                                                    |
-| ----------------------------------- | --------------------------------------------------------- |
-| Hospital Digital Examination System | Replaced paper workflows with a production-ready platform |
-| International Experience            | Worked with teams across Pakistan, UK and Denmark         |
-| Production Applications             | Built and deployed multiple full-stack applications       |
-| Developer Mentorship                | Trained and mentored 40+ developers                       |
-| React Migration                     | Improved performance and maintainability                  |
-| AI Development                      | Delivered AI-powered features and integrations            |
-
-</div>
+| Achievement | Impact |
+|---|---|
+| MediServe Healthcare System | Digitized hospital examination and certificate workflows |
+| Workflow Optimization | Reduced processing time from 30 to 8 minutes |
+| International Projects | Collaborated with teams in the UK and Denmark |
+| Developer Mentorship | Trained and mentored 40+ students |
+| SaaS Development | Built full-stack database-driven applications |
+| AI Development | Explored LLMs, RAG, and AI-powered applications |
 
 ---
 
-# Technology Stack
+## Technology Stack
 
-<div align="center">
+### Frontend Development
 
-### Frontend
+![React](https://img.shields.io/badge/React-6D1F3A?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-242027?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-8B3A52?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-6D1F3A?style=flat-square&logo=javascript&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-8B3A52?style=flat-square&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-6D1F3A?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-8B3A52?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-6D1F3A?style=flat-square&logo=css3&logoColor=white)
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge\&logo=mui\&logoColor=white)
+### Backend Development
 
-### Backend & Database
+![Node.js](https://img.shields.io/badge/Node.js-6D1F3A?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-242027?style=flat-square&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-8B3A52?style=flat-square&logo=nestjs&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-6D1F3A?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-8B3A52?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-6D1F3A?style=flat-square&logo=fastapi&logoColor=white)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express\&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge\&logo=nestjs\&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)
+### Databases
 
-### Tools & DevOps
+![MongoDB](https://img.shields.io/badge/MongoDB-6D1F3A?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8B3A52?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-6D1F3A?style=flat-square&logo=mysql&logoColor=white)
+![MS SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-8B3A52?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-6D1F3A?style=flat-square&logo=supabase&logoColor=white)
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge\&logo=graphql\&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge\&logo=socket.io\&logoColor=white)
+### AI & Emerging Technologies
 
-</div>
+![LLMs](https://img.shields.io/badge/LLMs-6D1F3A?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-8B3A52?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-6D1F3A?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-8B3A52?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-6D1F3A?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-8B3A52?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-6D1F3A?style=flat-square)
 
----
+### Tools & Engineering
 
-# GitHub Activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nooraizafshan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1&text_color=c7d2fe" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=nooraizafshan&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=6366F1&currStreakLabel=6366F1" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nooraizafshan&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6366F1&line=6366F1&point=E4E4E7" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=nooraizafshan&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</div>
+![Git](https://img.shields.io/badge/Git-6D1F3A?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-242027?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-8B3A52?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-6D1F3A?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-242027?style=flat-square&logo=vercel&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-8B3A52?style=flat-square&logo=prisma&logoColor=white)
 
 ---
 
-# Currently Learning
+## Featured Projects
 
-<div align="center">
+### MediServe — Hospital Medical Certificate Management System
 
-| Area          | Focus                                    |
-| ------------- | ---------------------------------------- |
+**Next.js | React | Node.js | MongoDB | REST APIs | RBAC | QR Verification**
+
+- Developed a digital healthcare examination and certificate management system.
+- Implemented registration, laboratory processing, consultant review, approvals, and certificate generation.
+- Integrated secure role-based workflows and QR verification.
+- Reduced processing time from approximately 30 minutes to 8 minutes per case.
+- Currently deployed in a hospital environment.
+
+### StationLive — UK Station Information & Passenger Platform
+
+**React | Vite | Supabase | PostgreSQL | Real-Time Features**
+
+- Developing station information and journey planning features.
+- Implementing live passenger messaging and community reports.
+- Integrated authentication, real-time functionality, and user preferences.
+
+### BioNexam — Educational SaaS Platform
+
+**Next.js | React | Node.js | Express | MongoDB**
+
+- Developed application modules, dashboards, REST APIs, and user management.
+- Implemented authentication, RBAC, and backend validation.
+
+### AI Medical Assistant — RAG-Based Healthcare Application
+
+**Python | FastAPI | React | ChromaDB | FAISS | LLMs**
+
+- Developed an AI healthcare assistant concept using retrieval-augmented generation.
+- Explored document processing, embeddings, vector retrieval, and LLM integration.
+- Designed a React frontend with Python backend services.
+
+### Multilingual AI Medical Scribe
+
+**Python | LLMs | NLP | Prompt Engineering**
+
+- Exploring Urdu and Pashto clinical conversation processing.
+- Designing structured medical information extraction and automated clinical note generation.
+
+---
+
+## Currently Learning & Exploring
+
+| Area | Focus |
+|---|---|
 | System Design | Scalable architectures and microservices |
-| PostgreSQL    | Performance optimization and indexing    |
-| .NET & C#     | Enterprise application development       |
-| GraphQL       | Schema design and subscriptions          |
-| WebSockets    | Real-time and event-driven systems       |
+| PostgreSQL | Database optimization and indexing |
+| .NET & C# | Enterprise application development |
+| Artificial Intelligence | LLMs, RAG, and AI agents |
+| Healthcare AI | Multilingual medical NLP |
+| Software Engineering | Performance, security, and maintainability |
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nooraizafshan&show_icons=true&theme=default&hide_border=true&bg_color=F4E9ED&title_color=6D1F3A&icon_color=8B3A52&text_color=242027"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=nooraizafshan&theme=default&hide_border=true&background=F4E9ED&ring=6D1F3A&fire=8B3A52&currStreakLabel=6D1F3A&sideLabels=6D1F3A&dates=242027"/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nooraizafshan&bg_color=F4E9ED&color=6D1F3A&line=8B3A52&point=6D1F3A&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
-# Let's Connect
+## Let's Connect
+
+I'm passionate about building reliable software that solves real-world problems.
+
+Whether it's a healthcare platform, SaaS product, AI-powered application, or scalable web solution, I'm always interested in meaningful engineering challenges and collaborations.
 
 <div align="center">
 
-Reliable, remote-ready software engineer with experience building products for healthcare, AI and SaaS companies.
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-6D1F3A?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/afshannoreen)
 
-If you have a product to build, improve or scale, let's connect.
+[![Portfolio](https://img.shields.io/badge/Explore%20My%20Portfolio-8B3A52?style=for-the-badge&logo=vercel&logoColor=white)](https://afshan-portfolio-ruby.vercel.app/)
 
-<br>
+[![Email](https://img.shields.io/badge/Contact%20Me-6D1F3A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:afshannoreen010@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/afshannoreen)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge\&logo=vercel\&logoColor=white)](https://afshan-portfolio-ruby.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:afshannoreen010@gmail.com)
+<br/>
 
-<br><br>
+![Profile Views](https://komarev.com/ghpvc/?username=nooraizafshan&color=6D1F3A&style=for-the-badge&label=PROFILE+VIEWS)
 
-![](https://komarev.com/ghpvc/?username=nooraizafshan\&color=6366F1\&style=for-the-badge\&label=Profile+Views)
-![](https://img.shields.io/github/followers/nooraizafshan?style=for-the-badge\&color=6366F1\&labelColor=0D1117)
+<br/>
 
-<br><br>
+> "I don't just write code — I build solutions that make a difference."
 
-> I don't just write code — I build things that work for real people.
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6D1F3A&height=110&section=footer"/>
 
 </div>
