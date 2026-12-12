@@ -415,23 +415,7 @@ MediServe digitizes medical examination and certificate workflows, replacing a p
 
 ---
 
-### 5. Multilingual AI Medical Scribe
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/PROJECT-RESEARCH%20%26%20EXPLORATION-8B3A52?style=for-the-badge"/>
-
-</div>
-
-- Exploring Urdu and Pashto clinical conversation processing.
-- Designing structured medical information extraction.
-- Exploring automated clinical note generation using language models.
-
-**Technology**
-
-`Python` `LLMs` `NLP` `Prompt Engineering`
-
----
 
 ## Currently Learning & Exploring
 
