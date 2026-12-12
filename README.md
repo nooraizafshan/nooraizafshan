@@ -23,7 +23,6 @@
 const afshan = {
   role: "Full Stack Software Engineer",
   experience: "3+ Years",
-  companies: "8 Companies",
   countries: "Pakistan • United Kingdom • Denmark",
   education: "BS Software Engineering (2022-2026)",
   current: ["CanDev Software Agency", "Tyro Soft"],
@@ -110,24 +109,10 @@ Sep 2025 – Jun 2026
 
 </td>
 
-<td width="50%">
 
-### IDO Innotech
 
-**AI-Assisted Developer**
 
-Jun 2025 – Dec 2025
 
-* AI-assisted development workflows
-* Product feature implementation
-* International remote collaboration
-* Application optimization
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
 
 ### BioNexam LMS
 
